@@ -1,0 +1,8 @@
+High order functions takes other functions as arguments
+callback function
+
+for name use "name of names"
+for object use "key in person"
+(for looping)
+
+deploying a website (using git branch & deploy)
